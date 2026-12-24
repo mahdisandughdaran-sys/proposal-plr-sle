@@ -20,7 +20,7 @@
 
 عنوان انگلیسی
 
-Association of the platelet-to-lymphocyte ratio with disease activity and renal function in patients with systemic lupus erythematosus attending or admitted to Ali-ibn Abi Talib Teaching Hospital, Zahedan, 2026–2028
+Association of the platelet-to-lymphocyte ratio with disease activity and renal function in patients with systemic lupus erythematosus attending or admitted to Ali-ibn Abi Talib Teaching Hospital, Zahedan, 2027–2028
 
 دانشجو: مهدی صندوقداران
 
